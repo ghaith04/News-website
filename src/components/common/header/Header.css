@@ -4,7 +4,8 @@
 }
 .head .logo img
 {
-    width: 500px;
+    width: 100%;
+    max-width: 500px;
 }
 header
 {
@@ -67,5 +68,12 @@ header li a:hover
     header ul li
     {
         margin-bottom: 30px;
+    }
+}
+@media screen and (max-width: 360px) 
+{
+    .head .logo img
+    {
+        max-width: 200px;
     }
 }

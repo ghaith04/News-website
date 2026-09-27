@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom'
 
 const Header = () => {
     const [navbar, setnavbar] = useState(false)
-  return (
+return (
     <>
         <Head/>
         <header>
@@ -28,7 +28,7 @@ const Header = () => {
             </div>
         </header>
     </>
-  )
+)
 }
 
 export default Header
